@@ -9,73 +9,32 @@
 locale                   : "en-US"
 title                    : "Xavier Jiménez-Albán"
 title_separator          : "-"
-name                     : &name "Xavier Jiménez Albán"
-description              : &description "Statistician, Economist, Accountant. Bridging Finance and Systems"
-url                      : https://xavierjimenezalban.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : "Xavier Jiménez Albán"
+description              : "Statistician, Economist, Accountant. Bridging Finance and Systems"
+url                      : https://xavierjimenezalban.github.io # the base hostname & protocol for the site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "xavierjimenezalban/xavierjimenezalban.github.io.github.io"
+repository               : "xavierjimenezalban/xavierjimenezalban.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
-comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            :
-  discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
-  facebook:
-    appid                :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark"
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
-atom_feed:
-  path                   : # blank (default) uses feed.xml
-
 # SEO Related
 google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
 
 # Social Sharing
-twitter:
-  xavnez                    : &twitter
-LinkedIn:
-  xavierjimenezalban               : &linkedin
-  app_id                 :
-  publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "og-image.png" # Open Graph default site image, in /images/
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
-
-
-# Analytics
-analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          :
+  type                   : "Person"
+  name                   : "Xavier Jiménez Albán"
+  links:
+    - "https://orcid.org/0000-0002-7227-9392"
+    - "https://scholar.google.es/citations?hl=es&user=1DnPItwAAAAJ"
+    - "https://www.researchgate.net/profile/Xavier-Jimenez-Alban"
+    - "https://www.linkedin.com/in/xavierjimenezalban"
+    - "https://github.com/xavierjimenezalban"
 
 
 # Site Author
@@ -84,71 +43,32 @@ author:
   avatar           : "profile.jpg"
   bio              : "M.S. in Statistics at UPC - Barcelona"
   location         : "Quito, Ecuador"
-  employer         :
-  pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.es/citations?hl=es&user=1DnPItwAAAAJ"
-  email            :
   researchgate     : "https://www.researchgate.net/profile/Xavier-Jimenez-Alban"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
   github           : "xavierjimenezalban"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
   linkedin         : "xavierjimenezalban"
   orcid            : "https://orcid.org/0000-0002-7227-9392"
-  pinterest        :
-  soundcloud       :
   stackoverflow    : "https://stackoverflow.com/users/9100441/xavier-jiménez-albán"
-  steam            :
-  tumblr           :
-  twitter          : "xavnez"
-  vine             :
-  weibo            :
-  xing             :
   youtube          : "@xavierjimenez"
-  wikipedia        :
 
 
 # Reading Files
 include:
-  - .htaccess
   - _pages
-  - files
 exclude:
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
   - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
-  - CHANGELOG
-  - Capfile
   - Gemfile
-  - Gruntfile.js
+  - Gemfile.lock
   - LICENSE
-  - README
-  - Rakefile
+  - README.md
+  - node_modules
+  - package.json
+  - package-lock.json
+  - vendor
+  # JS sources; only the built assets/js/main.min.js is served
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
-  - node_modules
-  - package.json
-  - tmp
-  - vendor
-keep_files:
-  - .git
-  - .svn
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
@@ -181,27 +101,10 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
-    output: false
-    permalink: /:collection/:path/
-  talks:
-    output: false
-    permalink: /:collection/:path/
 
 
 # Defaults
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: false
-      read_time: false
-      comments: false
-      share: false
-      related: false
   # _pages
   - scope:
       path: ""
@@ -217,7 +120,6 @@ defaults:
       layout: single
       author_profile: false
       share: false
-      comments: false
   # _publications
   - scope:
       path: ""
@@ -226,24 +128,6 @@ defaults:
       layout: single
       author_profile: true
       share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: false
-      share: false
 
 # Sass/SCSS
 sass:
@@ -252,55 +136,18 @@ sass:
 
 
 # Outputting
-permalink: /:categories/:title/
-# paginate: 5 # amount of posts to show
-# paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+permalink: /:title/
+timezone: America/Guayaquil # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
-
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
+  - jekyll-redirect-from
 
 
 # HTML Compression
