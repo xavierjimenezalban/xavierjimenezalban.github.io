@@ -13,7 +13,7 @@ Education
 ======
 * M.S. in Statistics & Operations Research - Polytechnic University of Catalonia, 2019
 * B.S. in Economics - Technical University of Loja, 2011
-* B.S. in Accounting & Auditing - Central University of Ecuador, 2024
+* B.S. in Accounting - Central University of Ecuador, 2024
 
 Work experience
 ======
