@@ -14,6 +14,7 @@ en: &DEFAULT_EN
   follow_label               : "Follow:"
   website_label              : "Website"
   email_label                : "Email"
+  powered_by                 : "Powered by"
   undefined_wpm              : "Undefined parameter words_per_minute at _config.yml"
 
 en-US:
