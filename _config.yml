@@ -72,6 +72,11 @@ exclude:
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
+# El gem github-pages impone jekyll-theme-primer si no se declara un tema,
+# lo que publicaba un assets/css/style.css de 75 KB que nada enlaza.
+# Este sitio trae sus propios _layouts e _includes.
+theme: null
+
 
 # Conversion
 markdown: kramdown
