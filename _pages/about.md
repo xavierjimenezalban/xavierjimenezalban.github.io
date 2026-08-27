@@ -14,7 +14,7 @@ Hi, I'm Xavier. I work where finance, statistics, and information systems meet: 
 
 I use stochastic processes — the same ones that model financial risk — to generate music. What interests me is what those models produce when you aim them at composition instead of at portfolios: expressive, non-deterministic musical structures rather than risk curves. I work on this with **Pure Data**, for real-time graphical programming, and **LilyPond**, for automated music engraving.
 
-The rest of my research is in **Applied Mathematics and Operations Research**. I use mathematical programming languages such as **AMPL** for optimization problems in logistics and finance.
+The rest of my research runs through **economics** — mainly **fiscal policy** and **development economics** — and **Applied Mathematics and Operations Research**, where I am drawn to optimization problems in logistics and finance and to modeling languages such as **AMPL**. Teaching interests me as a subject in its own right, not only as work I do.
 
 ## My background and history
 
