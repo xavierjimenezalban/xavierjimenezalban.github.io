@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Xavier Jiménez-Albán"
 title_separator          : "-"
 name                     : "Xavier Jiménez Albán"
-description              : "Statistician, Economist, Accountant. Bridging Finance and Systems"
+description              : "Economist based in Quito, Ecuador"
 url                      : https://xavierjimenezalban.github.io # the base hostname & protocol for the site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "xavierjimenezalban/xavierjimenezalban.github.io"
@@ -32,8 +32,6 @@ social:
   links:
     - "https://orcid.org/0000-0002-7227-9392"
     - "https://scholar.google.es/citations?hl=es&user=1DnPItwAAAAJ"
-    - "https://www.researchgate.net/profile/Xavier-Jimenez-Alban"
-    - "https://www.linkedin.com/in/xavierjimenezalban"
     - "https://github.com/xavierjimenezalban"
 
 
@@ -41,15 +39,11 @@ social:
 author:
   name             : "Xavier Jiménez Albán"
   avatar           : "profile.jpg"
-  bio              : "M.S. in Statistics at UPC - Barcelona"
+  bio              : "Economist"
   location         : "Quito, Ecuador"
   googlescholar    : "https://scholar.google.es/citations?hl=es&user=1DnPItwAAAAJ"
-  researchgate     : "https://www.researchgate.net/profile/Xavier-Jimenez-Alban"
   github           : "xavierjimenezalban"
-  linkedin         : "xavierjimenezalban"
   orcid            : "https://orcid.org/0000-0002-7227-9392"
-  stackoverflow    : "https://stackoverflow.com/users/9100441/xavier-jiménez-albán"
-  youtube          : "@xavierjimenez"
 
 
 # Reading Files
@@ -125,6 +119,7 @@ defaults:
       layout: single
       author_profile: false
       share: false
+      sitemap: false
   # _publications
   - scope:
       path: ""
@@ -133,6 +128,7 @@ defaults:
       layout: single
       author_profile: true
       share: true
+      sitemap: false
 
 # Sass/SCSS
 sass:
