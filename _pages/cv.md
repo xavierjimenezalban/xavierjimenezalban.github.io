@@ -18,7 +18,7 @@ Education
 
 Work experience
 ======
-* 2015 - Present: External Consultant
+* 2015 - 2026: External Consultant
 * Feb 2023 - Dec 2023: Research Analyst - Escuela Politécnica Nacional, Quito
 * Jul 2021 - Apr 2022: Data Consultant - Ministerio de Turismo, Quito
 * Jul 2020 - Mar 2022: Production Analyst - Fosforera Ecuatoriana S.A., Quito
