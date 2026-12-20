@@ -8,4 +8,4 @@ redirect_from:
   - /about.html
 ---
 
-I am an economist based in Quito, Ecuador. My research interests are development economics and business economics.
+I am an economist with research interests in development economics and business economics.
