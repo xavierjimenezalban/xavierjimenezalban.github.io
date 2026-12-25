@@ -12,29 +12,24 @@ redirect_from:
 
 Education
 ======
-* M.S. in Statistics & Operations Research - Universitat Politècnica de Catalunya (UPC), Barcelona, 2019
-* B.S. in Economics - Universidad Técnica Particular de Loja (UTPL), 2015
-* B.S. in Accounting - Universidad Central del Ecuador (UCE), Quito, 2024
+* Master's in Statistics and Operations Research - Universitat Politècnica de Catalunya (UPC) and Universitat de Barcelona (UB), 2019
+* Bachelor's degree in Accounting - Universidad Central del Ecuador (UCE), 2024
+* Bachelor's degree in Economics - Universidad Técnica Particular de Loja (UTPL), 2015
 
 Work experience
 ======
-* 2015 - 2026: External Consultant
-* Feb 2023 - Dec 2023: Research Analyst - Escuela Politécnica Nacional, Quito
-* Jul 2021 - Apr 2022: Data Consultant - Ministerio de Turismo, Quito
-* Jul 2020 - Mar 2022: Production Analyst - Fosforera Ecuatoriana S.A., Quito
-* Aug 2017 - Jun 2020: External Consultant - Freelance, Barcelona
-* Sep 2014 - Jul 2017: Tax Analyst - Procesadora Nacional de Alimentos C.A., Quito
-* Nov 2011 - Aug 2014: Project Specialist - Freelance, Quito
+* Oct 2025: Research Assistant - Escuela Politécnica Nacional (EPN), Quito
+* Dec 2024 - Jul 2025: Lecturer - Universidad Tecnológica Empresarial de Guayaquil (UTEG)
+* May 2018 - Sep 2024: Business Intelligence Consultant - Lastra & Partners, Quito (professional services, in three periods)
+* Feb 2023 - Dec 2023: Research Analyst - Escuela Politécnica Nacional (EPN), Quito
+* Nov 2021 - Apr 2022: Data Analyst (scholarship service period) - Ministry of Tourism, Quito
+* Jul 2020 - Mar 2022: Production Assistant - Fosforera Ecuatoriana S.A., Quito
+* Sep 2014 - Jul 2017: Tax Assistant - Pronaca, Quito
+* Nov 2011 - Aug 2014: Project Consultant - Consultora Marcia Cueva, Quito
   
 Skills
 ======
-* Programming Languages
-  * Python
-  * R
-  * JavaScript
-  * SAS
-  * SQL
-  * Julia
+* R, Python, Stata, SAS, Julia, SQL, MATLAB/Octave, LaTeX, Git
 
 Publications
 ======
