@@ -243,3 +243,13 @@
     }
   }
 }
+
+/*
+   CV dates, aligned to the right
+   ========================================================================== */
+
+.cv-date {
+  float: right;
+  margin-left: 1em;
+  white-space: nowrap;
+}
