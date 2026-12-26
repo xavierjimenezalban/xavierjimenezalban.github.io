@@ -253,3 +253,13 @@
   margin-left: 1em;
   white-space: nowrap;
 }
+
+/*
+   Project images
+   ========================================================================== */
+
+.project-image {
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid $border-color;
+}
