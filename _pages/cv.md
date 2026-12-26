@@ -51,7 +51,7 @@ Data and code
 
 Talks
 ------
-* <span class="cv-date">05/2026</span>*Optimizando el proceso de enseñanza y aprendizaje de la matemática: estrategias innovadoras y desafíos actuales*<br>3rd Symposium on University Outreach, Universidad de Guayaquil (invited)
+* <span class="cv-date">05/2026</span>*[El cerebro matemático: principios neurodidácticos para enseñar matemáticas](/talks/2026-el-cerebro-matematico)*<br>3rd Symposium on University Outreach, Universidad de Guayaquil, Ecuador
 
 Scholarships and awards
 ------
