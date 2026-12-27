@@ -2,6 +2,7 @@
 layout: archive
 title: "Projects"
 permalink: /projects/
+sitemap: false
 author_profile: true
 ---
 
