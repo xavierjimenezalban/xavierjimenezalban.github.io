@@ -1,0 +1,237 @@
+/* ==========================================================================
+   DARK THEME
+   ========================================================================== */
+
+$dark-background            : #1f2326;
+$dark-surface               : #2a2f33;
+$dark-border                : #434a50;
+$dark-text                  : #dfe2e5;
+$dark-muted                 : #a4abb1;
+$dark-link                  : #6cc0d8;
+
+/*
+   Theme toggle
+   ========================================================================== */
+
+.masthead__menu {
+  display: -webkit-box;
+  display: flex;
+  -webkit-box-align: center;
+          align-items: center;
+
+  nav {
+    -webkit-box-flex: 1;
+            flex: 1;
+  }
+}
+
+/* leave room for the toggle next to the links on phones */
+.masthead__menu-item--lg {
+  @include breakpoint(max-width $small - 1) {
+    padding-right: 0;
+  }
+}
+
+.theme-toggle {
+  margin-right: -0.5rem; /* align the icon with the page edge*/
+  padding: 0.5rem;
+  font-size: $type-size-5;
+  line-height: 1;
+  color: $masthead-link-color;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+
+  &:hover {
+    color: $masthead-link-color-hover;
+  }
+
+  .fa-moon {
+    display: none;
+  }
+
+  .no-js & {
+    display: none;
+  }
+}
+
+/*
+   Colors
+   ========================================================================== */
+
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    background-color: $dark-background;
+
+    body {
+      color: $dark-text;
+    }
+
+    ::selection {
+      color: $dark-background;
+      background: $dark-text;
+    }
+
+    a {
+      color: $dark-link;
+
+      &:hover {
+        color: mix(#fff, $dark-link, 40%);
+      }
+    }
+
+    u,
+    ins,
+    abbr[title] {
+      border-bottom-color: $dark-text;
+    }
+
+    hr,
+    .masthead,
+    .page__meta,
+    .page__share,
+    .page__related,
+    .archive__subtitle,
+    .nav__sub-title {
+      border-color: $dark-border;
+    }
+
+    figcaption,
+    .page__meta,
+    .archive__subtitle,
+    .footnote,
+    .footnotes {
+      color: $dark-muted;
+    }
+
+    .page__related {
+      background: $dark-surface;
+    }
+
+    /* masthead */
+
+    .greedy-nav {
+      background: $dark-background;
+
+      a,
+      a:hover {
+        color: $dark-text;
+      }
+
+      .hidden-links {
+        background: $dark-surface;
+        border-color: $dark-border;
+
+        li {
+          border-color: $dark-border;
+        }
+
+        a:hover {
+          background: $dark-border;
+        }
+
+        &:before {
+          border-color: $dark-border transparent;
+        }
+
+        &:after {
+          border-color: $dark-surface transparent;
+        }
+      }
+    }
+
+    .theme-toggle {
+      color: $dark-text;
+
+      .fa-sun {
+        display: none;
+      }
+
+      .fa-moon {
+        display: inline-block;
+      }
+    }
+
+    /* author profile */
+
+    .author__avatar img {
+      border-color: $dark-border;
+    }
+
+    .author__urls {
+      a {
+        color: inherit;
+      }
+
+      @include breakpoint(max-width $large - 1) {
+        background: $dark-surface;
+        border-color: $dark-border;
+
+        &:before {
+          border-color: $dark-border transparent;
+        }
+
+        &:after {
+          border-color: $dark-surface transparent;
+        }
+      }
+    }
+
+    .social-icons .fa,
+    .social-icons .fa-github {
+      color: inherit;
+    }
+
+    .btn {
+      color: #fff;
+    }
+
+    .btn--inverse {
+      color: $dark-text !important;
+      border-color: $dark-border !important;
+      background-color: $dark-surface;
+    }
+
+    /* tables and code */
+
+    table,
+    thead,
+    th,
+    td {
+      border-color: $dark-border;
+    }
+
+    thead {
+      background-color: $dark-surface;
+    }
+
+    p > code,
+    a > code,
+    li > code,
+    figcaption > code,
+    td > code,
+    .highlight {
+      background-color: $dark-surface;
+      border-color: $dark-border;
+    }
+
+    .highlight * {
+      color: $dark-text;
+    }
+
+    /* footer */
+
+    .page__footer {
+      color: $dark-muted;
+      background-color: $dark-surface;
+      border-color: $dark-border;
+
+      a,
+      .fas,
+      .fab {
+        color: inherit;
+      }
+    }
+  }
+}
