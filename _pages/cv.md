@@ -31,13 +31,13 @@ Academic positions
 
 Publications
 ------
-* **Jiménez-Albán, X.**, & Urquiza-Aguiar, L. (2026). [Oil price shocks, fiscal balance, and public investment in Ecuador, 2015–2025](/publications/oil-price-shocks-fiscal-balance-public-investment-ecuador/). *Economies*, *14*(12), Article 622. <https://doi.org/10.3390/economies14120622>
-* **Jiménez-Albán, X.**, & Monleón-Getino, A. (2021). [Statistical models for climate change in the bodies of water of the Mediterranean](/publications/statistical-models-climate-change-mediterranean/). *Journal of Environmental Hydrology*, *29*, Article 1. <http://www.hydroweb.com/protect/pubs/jeh/jeh2021/Jimenez.pdf>
+* <span class="cv-date">12/2026</span>**Jiménez-Albán, X.**, & Urquiza-Aguiar, L. (2026). [Oil price shocks, fiscal balance, and public investment in Ecuador, 2015–2025](/publications/oil-price-shocks-fiscal-balance-public-investment-ecuador/). *Economies*, *14*(12), Article 622. <https://doi.org/10.3390/economies14120622>
+* <span class="cv-date">02/2021</span>**Jiménez-Albán, X.**, & Monleón-Getino, A. (2021). [Statistical models for climate change in the bodies of water of the Mediterranean](/publications/statistical-models-climate-change-mediterranean/). *Journal of Environmental Hydrology*, *29*, Article 1. <http://www.hydroweb.com/protect/pubs/jeh/jeh2021/Jimenez.pdf>
 
 Data and code
 ------
-* **Jiménez-Albán, X.**, & Narváez, S. (2026). *Difusión de herramientas digitales en la enseñanza de matemáticas: estimación y comparación de modelos matemáticos*. Zenodo. <https://doi.org/10.5281/zenodo.22151101>
-* **Jiménez-Albán, X.**, & Urquiza-Aguiar, L. (2026). *Replication package for “Oil Price Shocks, Fiscal Balance, and Public Investment in Ecuador, 2015–2025”*. Zenodo. <https://doi.org/10.5281/zenodo.22233457>
+* <span class="cv-date">11/2026</span>**Jiménez-Albán, X.**, & Urquiza-Aguiar, L. (2026). *Replication package for “Oil Price Shocks, Fiscal Balance, and Public Investment in Ecuador, 2015–2025”*. Zenodo. <https://doi.org/10.5281/zenodo.22233457>
+* <span class="cv-date">09/2026</span>**Jiménez-Albán, X.**, & Narváez, S. (2026). *Difusión de herramientas digitales en la enseñanza de matemáticas: estimación y comparación de modelos matemáticos*. Zenodo. <https://doi.org/10.5281/zenodo.22151101>
 
 Talks
 ------
