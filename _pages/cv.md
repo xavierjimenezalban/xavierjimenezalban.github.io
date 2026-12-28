@@ -14,7 +14,7 @@ redirect_from:
 
 Research interests
 ------
-Development economics, fiscal policy, computational economics, business economics, corporate finance, management accounting, information systems
+Applied microeconomics, taxation, corporate finance, management accounting, intellectual capital, development economics, economics of education
 
 Education
 ------

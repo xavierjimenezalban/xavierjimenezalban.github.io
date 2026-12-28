@@ -8,4 +8,4 @@ redirect_from:
   - /about.html
 ---
 
-I am an economist with research interests in development economics and business economics.
+I am an economist with research interests in applied microeconomics and development economics.
