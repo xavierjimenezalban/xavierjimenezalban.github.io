@@ -10,7 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (English)](https://github.com/xavierjimenezalban/cv/releases/latest/download/cv-en.pdf){: .btn} [Descargar CV (español)](https://github.com/xavierjimenezalban/cv/releases/latest/download/cv-es.pdf){: .btn}
+<div class="cv" markdown="1">
 
 Research interests
 ------
@@ -18,16 +18,16 @@ Development economics, fiscal policy, computational economics, business economic
 
 Education
 ------
-* <span class="cv-date">2026</span>**Universidad de Guayaquil**, *Ecuador*<br>Master's degree in Education (Mathematics Education)
-* <span class="cv-date">2019</span>**Universitat Politècnica de Catalunya and Universitat de Barcelona**, *Spain*<br>Master's degree in Statistics and Operations Research
+* <span class="cv-date">2026</span>**Universidad de Guayaquil**<br>Master's degree in Education (Mathematics Education)
+* <span class="cv-date">2019</span>**Universitat Politècnica de Catalunya & Universitat de Barcelona**<br>Master's degree in Statistics and Operations Research
 * <span class="cv-date">2024</span>**Universidad Central del Ecuador**<br>Bachelor's degree in Accounting
-* <span class="cv-date">2015</span>**Universidad Técnica Particular de Loja**, *Ecuador*<br>Bachelor's degree in Economics
+* <span class="cv-date">2015</span>**Universidad Técnica Particular de Loja**<br>Bachelor's degree in Economics
 
 Academic positions
 ------
-* <span class="cv-date">10/2025</span>**Escuela Politécnica Nacional**, *Ecuador*<br>Research Assistant
-* <span class="cv-date">12/2024 – 07/2025</span>**Universidad Tecnológica Empresarial de Guayaquil**, *Ecuador*<br>Lecturer
-* <span class="cv-date">02/2023 – 12/2023</span>**Escuela Politécnica Nacional**, *Ecuador*<br>Research Analyst
+* <span class="cv-date">10/2025</span>**Escuela Politécnica Nacional**<br>Research Assistant
+* <span class="cv-date">12/2024 – 07/2025</span>**Universidad Tecnológica Empresarial de Guayaquil**<br>Lecturer
+* <span class="cv-date">02/2023 – 12/2023</span>**Escuela Politécnica Nacional**<br>Research Analyst
 
 Publications
 ------
@@ -63,11 +63,11 @@ Teaching
 
 Professional experience
 ------
-* <span class="cv-date">05/2018 – 09/2024</span>**Lastra & Partners**, *Quito, Ecuador*<br>Business Intelligence Consultant (professional services, in three periods)
-* <span class="cv-date">11/2021 – 04/2022</span>**Ministry of Tourism**, *Quito, Ecuador*<br>Data Analyst (scholarship service period)
-* <span class="cv-date">07/2020 – 03/2022</span>**Fosforera Ecuatoriana S.A.**, *Quito, Ecuador*<br>Production Assistant
-* <span class="cv-date">09/2014 – 07/2017</span>**Pronaca**, *Quito, Ecuador*<br>Tax Assistant
-* <span class="cv-date">11/2011 – 08/2014</span>**Consultora Marcia Cueva**, *Quito, Ecuador*<br>Project Consultant
+* <span class="cv-date">05/2018 – 09/2024</span>**Lastra & Partners**<br>Business Intelligence Consultant (professional services, in three periods)
+* <span class="cv-date">11/2021 – 04/2022</span>**Ministry of Tourism**<br>Data Analyst (scholarship service period)
+* <span class="cv-date">07/2020 – 03/2022</span>**Fosforera Ecuatoriana S.A.**<br>Production Assistant
+* <span class="cv-date">09/2014 – 07/2017</span>**Pronaca**<br>Tax Assistant
+* <span class="cv-date">11/2011 – 08/2014</span>**Consultora Marcia Cueva**<br>Project Consultant
 
 Further training
 ------
@@ -85,3 +85,5 @@ Other skills
 * *Languages:* Spanish (native), English (full professional proficiency)
 * *Software:* R, Python, Stata, SAS, Julia, SQL, MATLAB/Octave, LaTeX, Git
 * *Interests:* chess (FIDE and ICCF rated), guitar, computer music
+
+</div>

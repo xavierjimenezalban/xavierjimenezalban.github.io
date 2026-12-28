@@ -105,6 +105,12 @@ $dark-link                  : #6cc0d8;
       color: $dark-muted;
     }
 
+    .cv-date {
+      @include breakpoint(max-width $small - 1) {
+        color: $dark-muted;
+      }
+    }
+
     .page__related {
       background: $dark-surface;
     }

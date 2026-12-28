@@ -245,13 +245,47 @@
 }
 
 /*
-   CV dates, aligned to the right
+   CV: dates in a left column; above each entry on small screens
    ========================================================================== */
 
-.cv-date {
-  float: right;
-  margin-left: 1em;
-  white-space: nowrap;
+.cv {
+  ul {
+    margin-left: 0;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: 0.75em;
+  }
+
+  /* same gap below a subheading as between entries */
+  > p {
+    margin-bottom: 0.75em;
+  }
+
+  > p + ul {
+    margin-top: 0;
+  }
+
+  .cv-date {
+    display: block;
+    color: mix(#000, $gray, 10%);
+    white-space: nowrap;
+  }
+
+  @include breakpoint($small) {
+    > p,
+    > ul {
+      margin-left: 10em;
+    }
+
+    .cv-date {
+      float: left;
+      margin-left: -10em;
+      color: inherit;
+    }
+  }
 }
 
 /*
